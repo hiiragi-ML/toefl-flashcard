@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>自作TOEFL単語帳</title>
+		<style>
+			body {
+				font-family: sans-serif;
+				text-align: center;
+				margin-top: 50px;
+				background-color: #f4f4f9;
+			}
+			#card {
+				background: white;
+				width: 300px;
+				margin: 0 auto;
+				padding: 30px;
+				border-radius: 10px;
+				box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+			}
+			h1 {
+				font-size: 2em;
+				color: #333;
+			}
+			p {
+				font-size: 1.2em;
+				color: #666;
+				cursor: pointer;
+			}
+			button {
+				margin-top: 20px;
+				padding: 10px 20px;
+				font-size: 1em;
+				cursor: pointer;
+				border: none;
+				background-color: #007bff;
+				color: white;
+				border-radius: 5px;
+			}
+			button:hover {
+				background-color: #0056b3;
+			}
+			.hidden {
+				display: none;
+			}
+		</style>
+	</head>
+    <body>
+        <div id="card">
+            <h1 id="word">Loading...</h1>
+            <p id="meaning" class="hidden">ここをクリックして意味を表示</p>
+            <p id="example" class="hidden" style="font-size: 0.9em; color: #888;"></p>
+            <button id="nextBtn">次の単語へ</button>
+        </div>
+        <script src="app.js"></script>
+    </body>
+</html>
